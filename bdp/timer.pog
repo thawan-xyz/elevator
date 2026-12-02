@@ -50,183 +50,183 @@
             </Enumerated_Values>
         </Set>
         <Exp_Comparison op="=">
-            <Id value="LEVELS" typref="0" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:1:1"/>
+            <Id value="LEVELS" typref="0" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:1:1"/>
             <Binary_Exp op=".." typref="0">
-                <Integer_Literal value="0" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:1:2:1"/>
-                <Integer_Literal value="2" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:1:2:2"/>
+                <Integer_Literal value="0" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:1:2:1"/>
+                <Integer_Literal value="2" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:1:2:2"/>
             </Binary_Exp>
         </Exp_Comparison>
         <Exp_Comparison op="=">
-            <Id value="MAX_CAPACITY" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:2:1"/>
-            <Integer_Literal value="450" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:2:2"/>
+            <Id value="MAX_CAPACITY" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:2:1"/>
+            <Integer_Literal value="450" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:2:2"/>
         </Exp_Comparison>
         <Exp_Comparison op=":">
-            <Id value="SERVED" typref="2" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:3:1"/>
+            <Id value="SERVED" typref="2" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:3:1"/>
             <Binary_Exp op="&lt;-&gt;" typref="3">
                 <Binary_Exp op="*s" typref="4">
-                    <Id value="LEVELS" typref="0" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:3:2:1:1"/>
-                    <Id value="DIRECTIONS" typref="0" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:3:2:1:2"/>
+                    <Id value="LEVELS" typref="0" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:3:2:1:1"/>
+                    <Id value="DIRECTIONS" typref="0" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:3:2:1:2"/>
                 </Binary_Exp>
-                <Id value="BUTTONS" typref="0" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:3:2:2"/>
+                <Id value="BUTTONS" typref="0" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:3:2:2"/>
             </Binary_Exp>
         </Exp_Comparison>
         <Exp_Comparison op="=">
-            <Id value="SERVED" typref="2" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:4:1"/>
+            <Id value="SERVED" typref="2" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:4:1"/>
             <Nary_Exp op="{" typref="2">
                 <Binary_Exp op="|-&gt;" typref="5">
                     <Binary_Exp op="|-&gt;" typref="6">
-                        <Integer_Literal value="0" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:4:2:1:1:1"/>
-                        <Id value="UP" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:4:2:1:1:2"/>
+                        <Integer_Literal value="0" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:4:2:1:1:1"/>
+                        <Id value="UP" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:4:2:1:1:2"/>
                     </Binary_Exp>
-                    <Id value="L0" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:4:2:1:2"/>
+                    <Id value="L0" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:4:2:1:2"/>
                 </Binary_Exp>
                 <Binary_Exp op="|-&gt;" typref="5">
                     <Binary_Exp op="|-&gt;" typref="6">
-                        <Integer_Literal value="0" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:4:2:2:1:1"/>
-                        <Id value="UP" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:4:2:2:1:2"/>
+                        <Integer_Literal value="0" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:4:2:2:1:1"/>
+                        <Id value="UP" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:4:2:2:1:2"/>
                     </Binary_Exp>
-                    <Id value="UP0" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:4:2:2:2"/>
+                    <Id value="UP0" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:4:2:2:2"/>
                 </Binary_Exp>
                 <Binary_Exp op="|-&gt;" typref="5">
                     <Binary_Exp op="|-&gt;" typref="6">
-                        <Integer_Literal value="0" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:4:2:3:1:1"/>
-                        <Id value="DOWN" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:4:2:3:1:2"/>
+                        <Integer_Literal value="0" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:4:2:3:1:1"/>
+                        <Id value="DOWN" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:4:2:3:1:2"/>
                     </Binary_Exp>
-                    <Id value="L0" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:4:2:3:2"/>
+                    <Id value="L0" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:4:2:3:2"/>
                 </Binary_Exp>
                 <Binary_Exp op="|-&gt;" typref="5">
                     <Binary_Exp op="|-&gt;" typref="6">
-                        <Integer_Literal value="0" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:4:2:4:1:1"/>
-                        <Id value="DOWN" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:4:2:4:1:2"/>
+                        <Integer_Literal value="0" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:4:2:4:1:1"/>
+                        <Id value="DOWN" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:4:2:4:1:2"/>
                     </Binary_Exp>
-                    <Id value="UP0" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:4:2:4:2"/>
+                    <Id value="UP0" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:4:2:4:2"/>
                 </Binary_Exp>
                 <Binary_Exp op="|-&gt;" typref="5">
                     <Binary_Exp op="|-&gt;" typref="6">
-                        <Integer_Literal value="1" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:4:2:5:1:1"/>
-                        <Id value="UP" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:4:2:5:1:2"/>
+                        <Integer_Literal value="1" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:4:2:5:1:1"/>
+                        <Id value="UP" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:4:2:5:1:2"/>
                     </Binary_Exp>
-                    <Id value="L1" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:4:2:5:2"/>
+                    <Id value="L1" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:4:2:5:2"/>
                 </Binary_Exp>
                 <Binary_Exp op="|-&gt;" typref="5">
                     <Binary_Exp op="|-&gt;" typref="6">
-                        <Integer_Literal value="1" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:4:2:6:1:1"/>
-                        <Id value="UP" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:4:2:6:1:2"/>
+                        <Integer_Literal value="1" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:4:2:6:1:1"/>
+                        <Id value="UP" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:4:2:6:1:2"/>
                     </Binary_Exp>
-                    <Id value="UP1" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:4:2:6:2"/>
+                    <Id value="UP1" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:4:2:6:2"/>
                 </Binary_Exp>
                 <Binary_Exp op="|-&gt;" typref="5">
                     <Binary_Exp op="|-&gt;" typref="6">
-                        <Integer_Literal value="1" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:4:2:7:1:1"/>
-                        <Id value="DOWN" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:4:2:7:1:2"/>
+                        <Integer_Literal value="1" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:4:2:7:1:1"/>
+                        <Id value="DOWN" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:4:2:7:1:2"/>
                     </Binary_Exp>
-                    <Id value="L1" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:4:2:7:2"/>
+                    <Id value="L1" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:4:2:7:2"/>
                 </Binary_Exp>
                 <Binary_Exp op="|-&gt;" typref="5">
                     <Binary_Exp op="|-&gt;" typref="6">
-                        <Integer_Literal value="1" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:4:2:8:1:1"/>
-                        <Id value="DOWN" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:4:2:8:1:2"/>
+                        <Integer_Literal value="1" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:4:2:8:1:1"/>
+                        <Id value="DOWN" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:4:2:8:1:2"/>
                     </Binary_Exp>
-                    <Id value="DOWN1" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:4:2:8:2"/>
+                    <Id value="DOWN1" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:4:2:8:2"/>
                 </Binary_Exp>
                 <Binary_Exp op="|-&gt;" typref="5">
                     <Binary_Exp op="|-&gt;" typref="6">
-                        <Integer_Literal value="2" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:4:2:9:1:1"/>
-                        <Id value="UP" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:4:2:9:1:2"/>
+                        <Integer_Literal value="2" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:4:2:9:1:1"/>
+                        <Id value="UP" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:4:2:9:1:2"/>
                     </Binary_Exp>
-                    <Id value="L2" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:4:2:9:2"/>
+                    <Id value="L2" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:4:2:9:2"/>
                 </Binary_Exp>
                 <Binary_Exp op="|-&gt;" typref="5">
                     <Binary_Exp op="|-&gt;" typref="6">
-                        <Integer_Literal value="2" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:4:2:10:1:1"/>
-                        <Id value="UP" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:4:2:10:1:2"/>
+                        <Integer_Literal value="2" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:4:2:10:1:1"/>
+                        <Id value="UP" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:4:2:10:1:2"/>
                     </Binary_Exp>
-                    <Id value="DOWN2" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:4:2:10:2"/>
+                    <Id value="DOWN2" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:4:2:10:2"/>
                 </Binary_Exp>
                 <Binary_Exp op="|-&gt;" typref="5">
                     <Binary_Exp op="|-&gt;" typref="6">
-                        <Integer_Literal value="2" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:4:2:11:1:1"/>
-                        <Id value="DOWN" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:4:2:11:1:2"/>
+                        <Integer_Literal value="2" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:4:2:11:1:1"/>
+                        <Id value="DOWN" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:4:2:11:1:2"/>
                     </Binary_Exp>
-                    <Id value="L2" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:4:2:11:2"/>
+                    <Id value="L2" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:4:2:11:2"/>
                 </Binary_Exp>
                 <Binary_Exp op="|-&gt;" typref="5">
                     <Binary_Exp op="|-&gt;" typref="6">
-                        <Integer_Literal value="2" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:4:2:12:1:1"/>
-                        <Id value="DOWN" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:4:2:12:1:2"/>
+                        <Integer_Literal value="2" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:4:2:12:1:1"/>
+                        <Id value="DOWN" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:4:2:12:1:2"/>
                     </Binary_Exp>
-                    <Id value="DOWN2" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:4:1:4:2:12:2"/>
+                    <Id value="DOWN2" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:6:1:4:2:12:2"/>
                 </Binary_Exp>
             </Nary_Exp>
         </Exp_Comparison>
     </Define>
     <Define name="inext" hash="16021974119162962695">
         <Exp_Comparison op=":">
-            <Id value="passenger_weights" typref="4" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:5:1:1:1"/>
+            <Id value="passenger_weights" typref="4" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:7:1:1:1"/>
             <Unary_Exp op="seq" typref="7">
-                <Id value="NATURAL" typref="0" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:5:1:1:2:1"/>
+                <Id value="NATURAL" typref="0" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:7:1:1:2:1"/>
             </Unary_Exp>
         </Exp_Comparison>
         <Exp_Comparison op=":">
-            <Id value="current_floor" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:5:1:2:1"/>
-            <Id value="NATURAL" typref="0" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:5:1:2:2"/>
+            <Id value="current_floor" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:7:1:2:1"/>
+            <Id value="NATURAL" typref="0" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:7:1:2:2"/>
         </Exp_Comparison>
         <Exp_Comparison op=":">
-            <Id value="current_floor" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:5:1:3:1"/>
-            <Id value="LEVELS" typref="0" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:5:1:3:2"/>
+            <Id value="current_floor" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:7:1:3:1"/>
+            <Id value="LEVELS" typref="0" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:7:1:3:2"/>
         </Exp_Comparison>
         <Exp_Comparison op=":">
-            <Id value="travel_direction" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:5:1:4:1"/>
-            <Id value="DIRECTIONS" typref="0" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:5:1:4:2"/>
+            <Id value="travel_direction" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:7:1:4:1"/>
+            <Id value="DIRECTIONS" typref="0" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:7:1:4:2"/>
         </Exp_Comparison>
         <Exp_Comparison op=":">
-            <Id value="elevator_state" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:5:1:5:1"/>
-            <Id value="ELEVATOR_STATUS" typref="0" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:5:1:5:2"/>
+            <Id value="elevator_state" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:7:1:5:1"/>
+            <Id value="ELEVATOR_STATUS" typref="0" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:7:1:5:2"/>
         </Exp_Comparison>
         <Exp_Comparison op="&lt;:">
-            <Id value="pending_requests" typref="0" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:5:1:6:1"/>
-            <Id value="BUTTONS" typref="0" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:5:1:6:2"/>
+            <Id value="pending_requests" typref="0" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:7:1:6:1"/>
+            <Id value="BUTTONS" typref="0" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:7:1:6:2"/>
         </Exp_Comparison>
         <Exp_Comparison op=":">
-            <Id value="pending_requests" typref="0" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:5:1:7:1"/>
+            <Id value="pending_requests" typref="0" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:7:1:7:1"/>
             <Unary_Exp op="FIN" typref="8">
-                <Id value="BUTTONS" typref="0" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:5:1:7:2:1"/>
+                <Id value="BUTTONS" typref="0" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:7:1:7:2:1"/>
             </Unary_Exp>
         </Exp_Comparison>
         <Exp_Comparison op="&lt;:">
-            <Id value="tested_maintenance_buttons" typref="0" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:5:1:8:1"/>
-            <Id value="BUTTONS" typref="0" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:5:1:8:2"/>
+            <Id value="tested_maintenance_buttons" typref="0" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:7:1:8:1"/>
+            <Id value="BUTTONS" typref="0" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:7:1:8:2"/>
         </Exp_Comparison>
         <Exp_Comparison op=":">
-            <Id value="button_press_timestamps" typref="4" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:5:1:9:1"/>
+            <Id value="button_press_timestamps" typref="4" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:7:1:9:1"/>
             <Binary_Exp op="+-&gt;" typref="7">
-                <Id value="BUTTONS" typref="0" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:5:1:9:2:1"/>
-                <Id value="NATURAL" typref="0" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:5:1:9:2:2"/>
+                <Id value="BUTTONS" typref="0" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:7:1:9:2:1"/>
+                <Id value="NATURAL" typref="0" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:7:1:9:2:2"/>
             </Binary_Exp>
         </Exp_Comparison>
         <Binary_Pred op="=&gt;">
             <Exp_Comparison op="=">
-                <Id value="current_floor" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:5:1:10:1:1"/>
-                <Integer_Literal value="0" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:5:1:10:1:2"/>
+                <Id value="current_floor" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:7:1:10:1:1"/>
+                <Integer_Literal value="0" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:7:1:10:1:2"/>
             </Exp_Comparison>
             <Exp_Comparison op="=">
-                <Id value="travel_direction" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:5:1:10:2:1"/>
-                <Id value="UP" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:5:1:10:2:2"/>
+                <Id value="travel_direction" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:7:1:10:2:1"/>
+                <Id value="UP" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:7:1:10:2:2"/>
             </Exp_Comparison>
         </Binary_Pred>
         <Binary_Pred op="=&gt;">
             <Exp_Comparison op="=">
-                <Id value="current_floor" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:5:1:11:1:1"/>
-                <Integer_Literal value="2" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:5:1:11:1:2"/>
+                <Id value="current_floor" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:7:1:11:1:1"/>
+                <Integer_Literal value="2" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:7:1:11:1:2"/>
             </Exp_Comparison>
             <Exp_Comparison op="=">
-                <Id value="travel_direction" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:5:1:11:2:1"/>
-                <Id value="DOWN" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:5:1:11:2:2"/>
+                <Id value="travel_direction" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:7:1:11:2:1"/>
+                <Id value="DOWN" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:7:1:11:2:2"/>
             </Exp_Comparison>
         </Binary_Pred>
         <Exp_Comparison op=":">
-            <Id value="is_maintenance_key_inserted" typref="9" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:5:1:12:1"/>
-            <Id value="BOOL" typref="10" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:5:1:12:2"/>
+            <Id value="is_maintenance_key_inserted" typref="9" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:7:1:12:1"/>
+            <Id value="BOOL" typref="10" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:7:1:12:2"/>
         </Exp_Comparison>
     </Define>
     <Define name="inv" hash="11027801894804848871">
@@ -8280,14 +8280,14 @@
         <Definition name="ass"/>
         <Hypothesis>
             <Exp_Comparison op="=">
-                <Id value="is_maintenance_key_inserted" typref="9" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:7:6:1:1:1:1"/>
-                <Boolean_Literal value="FALSE" typref="9" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:7:6:1:1:1:2"/>
+                <Id value="is_maintenance_key_inserted" typref="9" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:9:6:1:1:1:1"/>
+                <Boolean_Literal value="FALSE" typref="9" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:9:6:1:1:1:2"/>
             </Exp_Comparison>
         </Hypothesis>
         <Hypothesis>
             <Exp_Comparison op="=">
-                <Id value="elevator_state" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:7:6:1:1:2:1"/>
-                <Id value="BROKEN" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:7:6:1:1:2:2"/>
+                <Id value="elevator_state" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:9:6:1:1:2:1"/>
+                <Id value="BROKEN" typref="1" tag="/opt/atelierb-free-24.04.2/press/bdb/elevator/bdp//machine.bxml:1:9:6:1:1:2:2"/>
             </Exp_Comparison>
         </Hypothesis>
         <Local_Hyp num="1">

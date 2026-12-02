@@ -1,0 +1,219 @@
+IMPLEMENTATION
+  machine_i
+
+REFINES
+  machine
+
+VALUES
+  LEVELS = 0..2;
+  MAX_CAPACITY = 450
+
+CONCRETE_VARIABLES
+  current_floor,
+  travel_direction,
+  is_maintenance_key_inserted,
+  pending_requests_array,
+  tested_maintenance_buttons_array,
+  button_pressed_array,
+  button_press_timestamps_array,
+  total_weight
+
+INVARIANT
+  current_floor : LEVELS &
+  travel_direction : DIRECTIONS &
+  is_maintenance_key_inserted : BOOL &
+
+  pending_requests_array : BUTTONS --> BOOL &
+  pending_requests = pending_requests_array~[{TRUE}] &
+
+  tested_maintenance_buttons_array : BUTTONS --> BOOL &
+  tested_maintenance_buttons = tested_maintenance_buttons_array~[{TRUE}] &
+
+  button_pressed_array : BUTTONS --> BOOL &
+  button_press_timestamps_array : BUTTONS --> NAT &
+  button_press_timestamps = button_pressed_array~[{TRUE}] <| button_press_timestamps_array &
+
+  total_weight : NAT &
+  total_weight = SIGMA(idx).(idx : dom(passenger_weights) | passenger_weights(idx))
+
+INITIALISATION
+  current_floor := 0;
+  travel_direction := UP;
+  elevator_state := OPEN;
+  is_maintenance_key_inserted := FALSE;
+
+  pending_requests_array := BUTTONS * {FALSE};
+  tested_maintenance_buttons_array := BUTTONS * {FALSE};
+  button_pressed_array := BUTTONS * {FALSE};
+  button_press_timestamps_array := BUTTONS * {0};
+
+  total_weight := 0
+
+OPERATIONS
+
+  time_step(door_expired, movement_done) =
+  BEGIN
+    tested_maintenance_buttons_array := BUTTONS * {FALSE};
+
+    VAR inner_button, call_button IN
+      IF current_floor = 0 THEN
+        inner_button := L0;
+        call_button := UP0
+      ELSIF current_floor = 1 & travel_direction = UP THEN
+        inner_button := L1;
+        call_button := UP1
+      ELSIF current_floor = 1 & travel_direction = DOWN THEN
+        inner_button := L1;
+        call_button := DOWN1
+      ELSIF current_floor = 2 THEN
+        inner_button := L2;
+        call_button := DOWN2
+      END;
+
+      IF elevator_state = OPEN & door_expired = TRUE THEN
+        elevator_state := BROKEN
+
+      ELSIF elevator_state = MOVING & movement_done = TRUE THEN
+        IF pending_requests_array(inner_button) = TRUE or
+           pending_requests_array(call_button) = TRUE THEN
+          elevator_state := OPEN;
+          pending_requests_array(inner_button) := FALSE;
+          pending_requests_array(call_button) := FALSE
+        ELSIF pending_requests_array(inner_button) = FALSE &
+              pending_requests_array(call_button) = FALSE THEN
+          elevator_state := IDLE
+        END
+
+      ELSIF elevator_state = IDLE &
+            (pending_requests_array(inner_button) = TRUE or
+             pending_requests_array(call_button) = TRUE) THEN
+        elevator_state := OPEN;
+        pending_requests_array(inner_button) := FALSE;
+        pending_requests_array(call_button) := FALSE
+
+      ELSIF elevator_state = IDLE & total_weight <= MAX_CAPACITY THEN
+        IF current_floor = 0 &
+           (pending_requests_array(L1) = TRUE or
+            pending_requests_array(L2) = TRUE or
+            pending_requests_array(UP1) = TRUE or
+            pending_requests_array(DOWN1) = TRUE or
+            pending_requests_array(DOWN2) = TRUE) THEN
+          elevator_state := MOVING;
+          current_floor := 1
+
+        ELSIF current_floor = 2 &
+              (pending_requests_array(L0) = TRUE or
+               pending_requests_array(L1) = TRUE or
+               pending_requests_array(UP0) = TRUE or
+               pending_requests_array(UP1) = TRUE or
+               pending_requests_array(DOWN1) = TRUE) THEN
+          elevator_state := MOVING;
+          current_floor := 1
+
+        ELSIF current_floor = 1 & travel_direction = UP &
+              (pending_requests_array(L2) = TRUE or
+               pending_requests_array(DOWN2) = TRUE) THEN
+          elevator_state := MOVING;
+          current_floor := 2;
+          travel_direction := DOWN
+
+        ELSIF current_floor = 1 & travel_direction = DOWN &
+              (pending_requests_array(L0) = TRUE or
+               pending_requests_array(UP0) = TRUE) THEN
+          elevator_state := MOVING;
+          current_floor := 0;
+          travel_direction := UP
+
+        ELSIF current_floor = 1 & travel_direction = UP &
+              pending_requests_array(DOWN1) = TRUE THEN
+          travel_direction := DOWN
+
+        ELSIF current_floor = 1 & travel_direction = DOWN &
+              pending_requests_array(UP1) = TRUE THEN
+          travel_direction := UP
+
+        ELSIF current_floor = 1 &
+              (pending_requests_array(L0) = TRUE or
+               pending_requests_array(UP0) = TRUE) THEN
+          elevator_state := MOVING;
+          current_floor := 0;
+          travel_direction := UP
+
+        ELSIF current_floor = 1 &
+              (pending_requests_array(L2) = TRUE or
+               pending_requests_array(DOWN2) = TRUE) THEN
+          elevator_state := MOVING;
+          current_floor := 2;
+          travel_direction := DOWN
+        END
+      END
+    END
+  END;
+
+  board_passenger(weight) =
+  BEGIN
+    total_weight := total_weight + weight
+  END;
+
+  disembark_passenger(weight) =
+  BEGIN
+    total_weight := total_weight - weight
+  END;
+
+  press_button_at(button, now) =
+  BEGIN
+    button_pressed_array(button) := TRUE;
+    button_press_timestamps_array(button) := now
+  END;
+
+  release_button_at(button, now) =
+  BEGIN
+    IF elevator_state = MAINTENANCE THEN
+      tested_maintenance_buttons_array(button) := TRUE
+    ELSIF now - button_press_timestamps_array(button) >= 3 THEN
+      pending_requests_array(button) := FALSE
+    ELSIF now - button_press_timestamps_array(button) < 3 THEN
+      pending_requests_array(button) := TRUE
+    END;
+    button_pressed_array(button) := FALSE
+  END;
+
+  insert_maintenance_key =
+  BEGIN
+    is_maintenance_key_inserted := TRUE;
+    elevator_state := MAINTENANCE;
+    pending_requests_array := BUTTONS * {FALSE};
+    button_pressed_array := BUTTONS * {FALSE}
+  END;
+
+  remove_key =
+  BEGIN
+    is_maintenance_key_inserted := FALSE;
+    elevator_state := OPEN
+  END;
+
+  open_door =
+  BEGIN
+    elevator_state := OPEN;
+    IF current_floor = 0 THEN
+      pending_requests_array(L0) := FALSE;
+      pending_requests_array(UP0) := FALSE
+    ELSIF current_floor = 1 THEN
+      pending_requests_array(L1) := FALSE;
+      IF travel_direction = UP THEN
+        pending_requests_array(UP1) := FALSE
+      ELSIF travel_direction = DOWN THEN
+        pending_requests_array(DOWN1) := FALSE
+      END
+    ELSIF current_floor = 2 THEN
+      pending_requests_array(L2) := FALSE;
+      pending_requests_array(DOWN2) := FALSE
+    END
+  END;
+
+  shut_door =
+  BEGIN
+    elevator_state := IDLE
+  END
+
+END

@@ -13,9 +13,11 @@ SETS
   */
   BUTTONS = {L0, L1, L2, UP0, UP1, DOWN1, DOWN2}
 
-CONSTANTS
+CONCRETE_CONSTANTS
   LEVELS,
-  MAX_CAPACITY,
+  MAX_CAPACITY
+
+ABSTRACT_CONSTANTS
   SERVED
 
 PROPERTIES
@@ -35,13 +37,14 @@ PROPERTIES
     (2 |-> DOWN) |-> L2, (2 |-> DOWN) |-> DOWN2
   }
 
+CONCRETE_VARIABLES
+  elevator_state
+
 VARIABLES
   passenger_weights,
 
   current_floor,
   travel_direction,
-
-  elevator_state,
 
   pending_requests,
   tested_maintenance_buttons,

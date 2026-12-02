@@ -38,15 +38,15 @@ THEORY ListVariablesX IS
   Context_List_Variables(Machine(timer))==(?);
   Abstract_List_Variables(Machine(timer))==(?);
   Local_List_Variables(Machine(timer))==(movement_duration,door_open_duration,global_time);
-  List_Variables(Machine(timer))==(movement_duration,door_open_duration,global_time,is_maintenance_key_inserted,button_press_timestamps,tested_maintenance_buttons,pending_requests,elevator_state,travel_direction,current_floor,passenger_weights);
-  External_List_Variables(Machine(timer))==(movement_duration,door_open_duration,global_time,is_maintenance_key_inserted,button_press_timestamps,tested_maintenance_buttons,pending_requests,elevator_state,travel_direction,current_floor,passenger_weights)
+  List_Variables(Machine(timer))==(movement_duration,door_open_duration,global_time,is_maintenance_key_inserted,button_press_timestamps,tested_maintenance_buttons,pending_requests,travel_direction,current_floor,passenger_weights);
+  External_List_Variables(Machine(timer))==(movement_duration,door_open_duration,global_time,is_maintenance_key_inserted,button_press_timestamps,tested_maintenance_buttons,pending_requests,travel_direction,current_floor,passenger_weights)
 END
 &
 THEORY ListVisibleVariablesX IS
   Inherited_List_VisibleVariables(Machine(timer))==(?);
   Abstract_List_VisibleVariables(Machine(timer))==(?);
-  External_List_VisibleVariables(Machine(timer))==(?);
-  Expanded_List_VisibleVariables(Machine(timer))==(?);
+  External_List_VisibleVariables(Machine(timer))==(elevator_state);
+  Expanded_List_VisibleVariables(Machine(timer))==(elevator_state);
   List_VisibleVariables(Machine(timer))==(?);
   Internal_List_VisibleVariables(Machine(timer))==(?)
 END
@@ -177,8 +177,8 @@ THEORY ListSubstitutionX IS
 END
 &
 THEORY ListConstantsX IS
-  List_Valuable_Constants(Machine(timer))==(LEVELS,MAX_CAPACITY,SERVED);
-  Inherited_List_Constants(Machine(timer))==(LEVELS,MAX_CAPACITY,SERVED);
+  List_Valuable_Constants(Machine(timer))==(LEVELS,MAX_CAPACITY);
+  Inherited_List_Constants(Machine(timer))==(LEVELS,MAX_CAPACITY);
   List_Constants(Machine(timer))==(?)
 END
 &
@@ -200,9 +200,9 @@ END
 &
 THEORY ListHiddenConstantsX IS
   Abstract_List_HiddenConstants(Machine(timer))==(?);
-  Expanded_List_HiddenConstants(Machine(timer))==(?);
+  Expanded_List_HiddenConstants(Machine(timer))==(SERVED);
   List_HiddenConstants(Machine(timer))==(?);
-  External_List_HiddenConstants(Machine(timer))==(?)
+  External_List_HiddenConstants(Machine(timer))==(SERVED)
 END
 &
 THEORY ListPropertiesX IS
@@ -227,15 +227,15 @@ THEORY ListANYVarX IS
 END
 &
 THEORY ListOfIdsX IS
-  List_Of_Ids(Machine(timer)) == (? | LEVELS,MAX_CAPACITY,SERVED,DIRECTIONS,ELEVATOR_STATUS,BUTTONS,UP,DOWN,OPEN,IDLE,MOVING,BROKEN,MAINTENANCE,L0,L1,L2,UP0,UP1,DOWN1,DOWN2 | movement_duration,door_open_duration,global_time | V,is_maintenance_key_inserted,button_press_timestamps,tested_maintenance_buttons,pending_requests,elevator_state,travel_direction,current_floor,passenger_weights | tick,press_button,release_button,close_door | board_passenger,disembark_passenger,insert_maintenance_key,remove_key,open_door | included(Machine(machine)) | ? | timer);
-  List_Of_HiddenCst_Ids(Machine(timer)) == (? | ?);
-  List_Of_VisibleCst_Ids(Machine(timer)) == (LEVELS,MAX_CAPACITY,SERVED);
-  List_Of_VisibleVar_Ids(Machine(timer)) == (? | ?);
+  List_Of_Ids(Machine(timer)) == (? | LEVELS,MAX_CAPACITY,DIRECTIONS,ELEVATOR_STATUS,BUTTONS,UP,DOWN,OPEN,IDLE,MOVING,BROKEN,MAINTENANCE,L0,L1,L2,UP0,UP1,DOWN1,DOWN2 | movement_duration,door_open_duration,global_time | V,is_maintenance_key_inserted,button_press_timestamps,tested_maintenance_buttons,pending_requests,travel_direction,current_floor,passenger_weights | tick,press_button,release_button,close_door | board_passenger,disembark_passenger,insert_maintenance_key,remove_key,open_door | included(Machine(machine)) | ? | timer);
+  List_Of_HiddenCst_Ids(Machine(timer)) == (? | SERVED);
+  List_Of_VisibleCst_Ids(Machine(timer)) == (LEVELS,MAX_CAPACITY);
+  List_Of_VisibleVar_Ids(Machine(timer)) == (? | elevator_state);
   List_Of_Ids_SeenBNU(Machine(timer)) == (?: ?);
-  List_Of_Ids(Machine(machine)) == (LEVELS,MAX_CAPACITY,SERVED,DIRECTIONS,ELEVATOR_STATUS,BUTTONS,UP,DOWN,OPEN,IDLE,MOVING,BROKEN,MAINTENANCE,L0,L1,L2,UP0,UP1,DOWN1,DOWN2 | ? | is_maintenance_key_inserted,button_press_timestamps,tested_maintenance_buttons,pending_requests,elevator_state,travel_direction,current_floor,passenger_weights | ? | time_step,board_passenger,disembark_passenger,press_button_at,release_button_at,insert_maintenance_key,remove_key,open_door,shut_door | ? | ? | ? | machine);
-  List_Of_HiddenCst_Ids(Machine(machine)) == (? | ?);
-  List_Of_VisibleCst_Ids(Machine(machine)) == (LEVELS,MAX_CAPACITY,SERVED);
-  List_Of_VisibleVar_Ids(Machine(machine)) == (? | ?);
+  List_Of_Ids(Machine(machine)) == (LEVELS,MAX_CAPACITY,DIRECTIONS,ELEVATOR_STATUS,BUTTONS,UP,DOWN,OPEN,IDLE,MOVING,BROKEN,MAINTENANCE,L0,L1,L2,UP0,UP1,DOWN1,DOWN2 | ? | is_maintenance_key_inserted,button_press_timestamps,tested_maintenance_buttons,pending_requests,travel_direction,current_floor,passenger_weights | ? | time_step,board_passenger,disembark_passenger,press_button_at,release_button_at,insert_maintenance_key,remove_key,open_door,shut_door | ? | ? | ? | machine);
+  List_Of_HiddenCst_Ids(Machine(machine)) == (SERVED | ?);
+  List_Of_VisibleCst_Ids(Machine(machine)) == (LEVELS,MAX_CAPACITY);
+  List_Of_VisibleVar_Ids(Machine(machine)) == (elevator_state | ?);
   List_Of_Ids_SeenBNU(Machine(machine)) == (?: ?)
 END
 &
@@ -244,11 +244,19 @@ THEORY SetsEnvX IS
 END
 &
 THEORY ConstantsEnvX IS
-  Constants(Machine(timer)) == (Type(SERVED) == Cst(SetOf(btype(INTEGER,?,?)*etype(DIRECTIONS,?,?)*etype(BUTTONS,?,?)));Type(MAX_CAPACITY) == Cst(btype(INTEGER,?,?));Type(LEVELS) == Cst(SetOf(btype(INTEGER,"[LEVELS","]LEVELS")));Type(DOWN2) == Cst(etype(BUTTONS,0,6));Type(DOWN1) == Cst(etype(BUTTONS,0,6));Type(UP1) == Cst(etype(BUTTONS,0,6));Type(UP0) == Cst(etype(BUTTONS,0,6));Type(L2) == Cst(etype(BUTTONS,0,6));Type(L1) == Cst(etype(BUTTONS,0,6));Type(L0) == Cst(etype(BUTTONS,0,6));Type(MAINTENANCE) == Cst(etype(ELEVATOR_STATUS,0,4));Type(BROKEN) == Cst(etype(ELEVATOR_STATUS,0,4));Type(MOVING) == Cst(etype(ELEVATOR_STATUS,0,4));Type(IDLE) == Cst(etype(ELEVATOR_STATUS,0,4));Type(OPEN) == Cst(etype(ELEVATOR_STATUS,0,4));Type(DOWN) == Cst(etype(DIRECTIONS,0,1));Type(UP) == Cst(etype(DIRECTIONS,0,1)))
+  Constants(Machine(timer)) == (Type(MAX_CAPACITY) == Cst(btype(INTEGER,?,?));Type(LEVELS) == Cst(SetOf(btype(INTEGER,"[LEVELS","]LEVELS")));Type(DOWN2) == Cst(etype(BUTTONS,0,6));Type(DOWN1) == Cst(etype(BUTTONS,0,6));Type(UP1) == Cst(etype(BUTTONS,0,6));Type(UP0) == Cst(etype(BUTTONS,0,6));Type(L2) == Cst(etype(BUTTONS,0,6));Type(L1) == Cst(etype(BUTTONS,0,6));Type(L0) == Cst(etype(BUTTONS,0,6));Type(MAINTENANCE) == Cst(etype(ELEVATOR_STATUS,0,4));Type(BROKEN) == Cst(etype(ELEVATOR_STATUS,0,4));Type(MOVING) == Cst(etype(ELEVATOR_STATUS,0,4));Type(IDLE) == Cst(etype(ELEVATOR_STATUS,0,4));Type(OPEN) == Cst(etype(ELEVATOR_STATUS,0,4));Type(DOWN) == Cst(etype(DIRECTIONS,0,1));Type(UP) == Cst(etype(DIRECTIONS,0,1)))
+END
+&
+THEORY HiddenConstantsEnvX IS
+  HiddenConstants(Machine(timer)) == (Type(SERVED) == HCst(SetOf(btype(INTEGER,?,?)*etype(DIRECTIONS,?,?)*etype(BUTTONS,?,?))))
 END
 &
 THEORY VariablesEnvX IS
-  Variables(Machine(timer)) == (Type(passenger_weights) == Mvl(SetOf(btype(INTEGER,?,?)*btype(INTEGER,?,?)));Type(current_floor) == Mvl(btype(INTEGER,?,?));Type(travel_direction) == Mvl(etype(DIRECTIONS,?,?));Type(elevator_state) == Mvl(etype(ELEVATOR_STATUS,?,?));Type(pending_requests) == Mvl(SetOf(etype(BUTTONS,?,?)));Type(tested_maintenance_buttons) == Mvl(SetOf(etype(BUTTONS,?,?)));Type(button_press_timestamps) == Mvl(SetOf(etype(BUTTONS,?,?)*btype(INTEGER,?,?)));Type(is_maintenance_key_inserted) == Mvl(btype(BOOL,?,?));Type(movement_duration) == Mvl(btype(INTEGER,?,?));Type(door_open_duration) == Mvl(btype(INTEGER,?,?));Type(global_time) == Mvl(btype(INTEGER,?,?)))
+  Variables(Machine(timer)) == (Type(passenger_weights) == Mvl(SetOf(btype(INTEGER,?,?)*btype(INTEGER,?,?)));Type(current_floor) == Mvl(btype(INTEGER,?,?));Type(travel_direction) == Mvl(etype(DIRECTIONS,?,?));Type(pending_requests) == Mvl(SetOf(etype(BUTTONS,?,?)));Type(tested_maintenance_buttons) == Mvl(SetOf(etype(BUTTONS,?,?)));Type(button_press_timestamps) == Mvl(SetOf(etype(BUTTONS,?,?)*btype(INTEGER,?,?)));Type(is_maintenance_key_inserted) == Mvl(btype(BOOL,?,?));Type(movement_duration) == Mvl(btype(INTEGER,?,?));Type(door_open_duration) == Mvl(btype(INTEGER,?,?));Type(global_time) == Mvl(btype(INTEGER,?,?)))
+END
+&
+THEORY VisibleVariablesEnvX IS
+  VisibleVariables(Machine(timer)) == (Type(elevator_state) == Mvv(etype(ELEVATOR_STATUS,?,?)))
 END
 &
 THEORY OperationsEnvX IS

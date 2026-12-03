@@ -61,7 +61,8 @@ OPERATIONS
   press_button ( button ) =
   PRE
     button : BUTTONS &
-    button /: dom ( button_press_timestamps )
+    button /: dom ( button_press_timestamps ) &
+    global_time : NAT
   THEN
     press_button_at ( button , global_time )
   END ;
@@ -72,7 +73,8 @@ OPERATIONS
   release_button ( button ) =
   PRE
     button : BUTTONS &
-    button : dom ( button_press_timestamps )
+    button : dom ( button_press_timestamps ) &
+    global_time : NAT
   THEN
     release_button_at ( button , global_time )
   END ;

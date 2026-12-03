@@ -14,5 +14,8 @@
         <component_file path="/opt/atelierb-free-24.04.2/press/bdb/elevator" name="timer" suffix="mch" user="thawan">
             <component name="timer" type="specification" />
         </component_file>
+        <component_file path="/opt/atelierb-free-24.04.2/press/bdb/elevator" name="timer_i" suffix="imp" user="thawan">
+            <component name="timer_i" type="implementation" />
+        </component_file>
     </project>
 </db_xml>

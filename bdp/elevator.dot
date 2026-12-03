@@ -1,5 +1,6 @@
 digraph {
 machine_i [ label=" machine\nmachine_i " shape= box ]
-timer [ label=" timer " shape= box ]
+timer_i [ label=" timer\ntimer_i " shape= box ]
 
+"timer_i" -> "machine_i" []
 }

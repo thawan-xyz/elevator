@@ -162,7 +162,7 @@ OPERATIONS
   board_passenger(weight) =
   PRE
     elevator_state /: {IDLE, MOVING} &
-    weight : NATURAL
+    weight : NAT
   THEN
     passenger_weights := passenger_weights <- weight
   END;
@@ -175,7 +175,7 @@ OPERATIONS
   disembark_passenger(weight) =
   PRE
     elevator_state /: {IDLE, MOVING} &
-    weight : NATURAL &
+    weight : NAT &
     weight : ran(passenger_weights)
   THEN
     ANY idx WHERE
@@ -192,7 +192,7 @@ OPERATIONS
   PRE
     button : BUTTONS &
     button /: dom(button_press_timestamps) &
-    now : NATURAL
+    now : NAT
   THEN
     button_press_timestamps(button) := now
   END;
@@ -206,7 +206,7 @@ OPERATIONS
   PRE
     button : BUTTONS &
     button : dom(button_press_timestamps) &
-    now : NATURAL
+    now : NAT
   THEN
     IF elevator_state = MAINTENANCE THEN
       tested_maintenance_buttons := tested_maintenance_buttons \/ {button}

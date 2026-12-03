@@ -2399,9 +2399,9 @@
 <Pos l='165' c='5' s='6'/>
 </Attr>
 </Id>
-<Id value='NATURAL' typref='2'>
+<Id value='NAT' typref='2'>
 <Attr>
-<Pos l='165' c='14' s='7'/>
+<Pos l='165' c='14' s='3'/>
 </Attr>
 </Id>
 </Exp_Comparison>
@@ -2486,9 +2486,9 @@
 <Pos l='178' c='5' s='6'/>
 </Attr>
 </Id>
-<Id value='NATURAL' typref='2'>
+<Id value='NAT' typref='2'>
 <Attr>
-<Pos l='178' c='14' s='7'/>
+<Pos l='178' c='14' s='3'/>
 </Attr>
 </Id>
 </Exp_Comparison>
@@ -2701,9 +2701,9 @@
 <Pos l='195' c='5' s='3'/>
 </Attr>
 </Id>
-<Id value='NATURAL' typref='2'>
+<Id value='NAT' typref='2'>
 <Attr>
-<Pos l='195' c='11' s='7'/>
+<Pos l='195' c='11' s='3'/>
 </Attr>
 </Id>
 </Exp_Comparison>
@@ -2803,9 +2803,9 @@
 <Pos l='209' c='5' s='3'/>
 </Attr>
 </Id>
-<Id value='NATURAL' typref='2'>
+<Id value='NAT' typref='2'>
 <Attr>
-<Pos l='209' c='11' s='7'/>
+<Pos l='209' c='11' s='3'/>
 </Attr>
 </Id>
 </Exp_Comparison>

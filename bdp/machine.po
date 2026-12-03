@@ -102,7 +102,7 @@ not(((elevator_state) = ((2|->ELEVATOR_STATUS))) & (SIGMA(idx).(((idx) : (dom(pa
 (((2|->DIRECTIONS)) = ((1|->DIRECTIONS)));
 (((1|->DIRECTIONS)) = ((2|->DIRECTIONS)));
 not(((elevator_state) : (({(2|->ELEVATOR_STATUS)}\/{(3|->ELEVATOR_STATUS)}))));
-weight : INTEGER & 0 <= weight & ((weight) : (NATURAL));
+((weight) : (NAT));
 ((((passenger_weights) <- (weight))) : (seq(NATURAL)));
 ((weight) : (ran(passenger_weights)));
 ((idx) : (dom(passenger_weights)));
@@ -110,7 +110,7 @@ weight : INTEGER & 0 <= weight & ((weight) : (NATURAL));
 ((((((passenger_weights) /|\ ((idx - 1)))) ^ (((passenger_weights) \|/ (idx))))) : (seq(NATURAL)));
 ((button) : (((1..7)*{BUTTONS})));
 not(((button) : (dom(button_press_timestamps))));
-now : INTEGER & 0 <= now & ((now) : (NATURAL));
+((now) : (NAT));
 ((((button_press_timestamps) <+ (({((button) |-> (now))})))) : (((((1..7)*{BUTTONS})) +-> (NATURAL))));
 ((button) : (dom(button_press_timestamps)));
 ((elevator_state) = ((5|->ELEVATOR_STATUS)));

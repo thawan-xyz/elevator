@@ -9,7 +9,7 @@ VALUES
   MAX_CAPACITY = 450
 
 CONCRETE_VARIABLES
-  current_floor ,
+  current_floor_value ,
   travel_direction ,
   is_maintenance_key_inserted ,
   pending_requests_array ,
@@ -19,7 +19,8 @@ CONCRETE_VARIABLES
   total_weight
 
 INVARIANT
-  current_floor : LEVELS &
+  current_floor_value : LEVELS &
+  current_floor_value = current_floor &
   travel_direction : DIRECTIONS &
   is_maintenance_key_inserted : BOOL &
 
@@ -37,7 +38,7 @@ INVARIANT
   total_weight = SIGMA ( idx ) . ( idx : dom ( passenger_weights ) | passenger_weights ( idx ) )
 
 INITIALISATION
-  current_floor := 0 ;
+  current_floor_value := 0 ;
   travel_direction := UP ;
   elevator_state := OPEN ;
   is_maintenance_key_inserted := FALSE ;
@@ -50,101 +51,102 @@ INITIALISATION
   total_weight := 0
 
 OPERATIONS
-
   time_step ( door_expired , movement_done ) =
   BEGIN
     tested_maintenance_buttons_array := BUTTONS * { FALSE } ;
 
-    VAR inner_button , call_button IN
+    VAR inner_button , call_button , inner_pending , call_pending ,
+        pending_L0 , pending_L1 , pending_L2 ,
+        pending_UP0 , pending_UP1 , pending_DOWN1 , pending_DOWN2
+    IN
+      /* Foto do estado das chamadas no inicio do passo */
+      pending_L0 := pending_requests_array ( L0 ) ;
+      pending_L1 := pending_requests_array ( L1 ) ;
+      pending_L2 := pending_requests_array ( L2 ) ;
+      pending_UP0 := pending_requests_array ( UP0 ) ;
+      pending_UP1 := pending_requests_array ( UP1 ) ;
+      pending_DOWN1 := pending_requests_array ( DOWN1 ) ;
+      pending_DOWN2 := pending_requests_array ( DOWN2 ) ;
+
       /* Botoes atendidos neste andar e sentido (equivale ao SERVED) */
-      IF current_floor = 0 THEN
+      IF current_floor_value = 0 THEN
         inner_button := L0 ;
         call_button := UP0
-      ELSIF current_floor = 1 & travel_direction = UP THEN
+      ELSIF current_floor_value = 1 & travel_direction = UP THEN
         inner_button := L1 ;
         call_button := UP1
-      ELSIF current_floor = 1 & travel_direction = DOWN THEN
+      ELSIF current_floor_value = 1 & travel_direction = DOWN THEN
         inner_button := L1 ;
         call_button := DOWN1
-      ELSIF current_floor = 2 THEN
+      ELSIF current_floor_value = 2 THEN
         inner_button := L2 ;
         call_button := DOWN2
       END ;
+
+      inner_pending := pending_requests_array ( inner_button ) ;
+      call_pending := pending_requests_array ( call_button ) ;
 
       IF elevator_state = OPEN & door_expired = TRUE THEN
         elevator_state := BROKEN
 
       ELSIF elevator_state = MOVING & movement_done = TRUE THEN
-        IF pending_requests_array ( inner_button ) = TRUE or
-           pending_requests_array ( call_button ) = TRUE THEN
+        IF inner_pending = TRUE or call_pending = TRUE THEN
           elevator_state := OPEN ;
           pending_requests_array ( inner_button ) := FALSE ;
           pending_requests_array ( call_button ) := FALSE
-        ELSIF pending_requests_array ( inner_button ) = FALSE &
-              pending_requests_array ( call_button ) = FALSE THEN
+        ELSIF inner_pending = FALSE & call_pending = FALSE THEN
           elevator_state := IDLE
         END
 
       ELSIF elevator_state = IDLE &
-            ( pending_requests_array ( inner_button ) = TRUE or
-             pending_requests_array ( call_button ) = TRUE ) THEN
+            ( inner_pending = TRUE or call_pending = TRUE ) THEN
         elevator_state := OPEN ;
         pending_requests_array ( inner_button ) := FALSE ;
         pending_requests_array ( call_button ) := FALSE
 
       ELSIF elevator_state = IDLE & total_weight <= MAX_CAPACITY THEN
-        IF current_floor = 0 &
-           ( pending_requests_array ( L1 ) = TRUE or
-            pending_requests_array ( L2 ) = TRUE or
-            pending_requests_array ( UP1 ) = TRUE or
-            pending_requests_array ( DOWN1 ) = TRUE or
-            pending_requests_array ( DOWN2 ) = TRUE ) THEN
+        IF current_floor_value = 0 &
+           ( pending_L1 = TRUE or pending_L2 = TRUE or pending_UP1 = TRUE or
+            pending_DOWN1 = TRUE or pending_DOWN2 = TRUE ) THEN
           elevator_state := MOVING ;
-          current_floor := 1
+          current_floor_value := 1
 
-        ELSIF current_floor = 2 &
-              ( pending_requests_array ( L0 ) = TRUE or
-               pending_requests_array ( L1 ) = TRUE or
-               pending_requests_array ( UP0 ) = TRUE or
-               pending_requests_array ( UP1 ) = TRUE or
-               pending_requests_array ( DOWN1 ) = TRUE ) THEN
+        ELSIF current_floor_value = 2 &
+              ( pending_L0 = TRUE or pending_L1 = TRUE or pending_UP0 = TRUE or
+               pending_UP1 = TRUE or pending_DOWN1 = TRUE ) THEN
           elevator_state := MOVING ;
-          current_floor := 1
+          current_floor_value := 1
 
-        ELSIF current_floor = 1 & travel_direction = UP &
-              ( pending_requests_array ( L2 ) = TRUE or
-               pending_requests_array ( DOWN2 ) = TRUE ) THEN
+        ELSIF current_floor_value = 1 & travel_direction = UP &
+              ( pending_L2 = TRUE or pending_DOWN2 = TRUE ) THEN
           elevator_state := MOVING ;
-          current_floor := 2 ;
+          current_floor_value := 2 ;
           travel_direction := DOWN
 
-        ELSIF current_floor = 1 & travel_direction = DOWN &
-              ( pending_requests_array ( L0 ) = TRUE or
-               pending_requests_array ( UP0 ) = TRUE ) THEN
+        ELSIF current_floor_value = 1 & travel_direction = DOWN &
+              ( pending_L0 = TRUE or pending_UP0 = TRUE ) THEN
           elevator_state := MOVING ;
-          current_floor := 0 ;
+          current_floor_value := 0 ;
           travel_direction := UP
 
-        ELSIF current_floor = 1 & travel_direction = UP &
-              pending_requests_array ( DOWN1 ) = TRUE THEN
+        ELSIF current_floor_value = 1 & travel_direction = UP &
+              pending_DOWN1 = TRUE THEN
           travel_direction := DOWN
 
-        ELSIF current_floor = 1 & travel_direction = DOWN &
-              pending_requests_array ( UP1 ) = TRUE THEN
+        ELSIF current_floor_value = 1 & travel_direction = DOWN &
+              pending_UP1 = TRUE THEN
           travel_direction := UP
 
-        ELSIF current_floor = 1 &
-              ( pending_requests_array ( L0 ) = TRUE or
-               pending_requests_array ( UP0 ) = TRUE ) THEN
+        ELSIF current_floor_value = 1 &
+              ( pending_L0 = TRUE or pending_UP0 = TRUE ) THEN
           elevator_state := MOVING ;
-          current_floor := 0 ;
+          current_floor_value := 0 ;
           travel_direction := UP
 
-        ELSIF current_floor = 1 &
-              ( pending_requests_array ( L2 ) = TRUE or
-               pending_requests_array ( DOWN2 ) = TRUE ) THEN
+        ELSIF current_floor_value = 1 &
+              ( pending_L2 = TRUE or pending_DOWN2 = TRUE ) THEN
           elevator_state := MOVING ;
-          current_floor := 2 ;
+          current_floor_value := 2 ;
           travel_direction := DOWN
         END
       END
@@ -168,14 +170,17 @@ OPERATIONS
   END ;
 
   release_button_at ( button , now ) =
-  BEGIN
+  VAR held_time IN
+    held_time := now - button_press_timestamps_array ( button ) ;
+
     IF elevator_state = MAINTENANCE THEN
       tested_maintenance_buttons_array ( button ) := TRUE
-    ELSIF now - button_press_timestamps_array ( button ) >= 3 THEN
+    ELSIF held_time >= 3 THEN
       pending_requests_array ( button ) := FALSE
-    ELSIF now - button_press_timestamps_array ( button ) < 3 THEN
+    ELSIF held_time < 3 THEN
       pending_requests_array ( button ) := TRUE
     END ;
+
     button_pressed_array ( button ) := FALSE
   END ;
 
@@ -196,17 +201,17 @@ OPERATIONS
   open_door =
   BEGIN
     elevator_state := OPEN ;
-    IF current_floor = 0 THEN
+    IF current_floor_value = 0 THEN
       pending_requests_array ( L0 ) := FALSE ;
       pending_requests_array ( UP0 ) := FALSE
-    ELSIF current_floor = 1 THEN
+    ELSIF current_floor_value = 1 THEN
       pending_requests_array ( L1 ) := FALSE ;
       IF travel_direction = UP THEN
         pending_requests_array ( UP1 ) := FALSE
       ELSIF travel_direction = DOWN THEN
         pending_requests_array ( DOWN1 ) := FALSE
       END
-    ELSIF current_floor = 2 THEN
+    ELSIF current_floor_value = 2 THEN
       pending_requests_array ( L2 ) := FALSE ;
       pending_requests_array ( DOWN2 ) := FALSE
     END

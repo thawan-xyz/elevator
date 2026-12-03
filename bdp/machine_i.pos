@@ -278,7 +278,7 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1; 2)" proofState="Unproved"/>
+<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -290,7 +290,7 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1; 2)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -298,7 +298,7 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1; 2)" proofState="Unproved"/>
+<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -578,7 +578,7 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1; 2)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
@@ -998,7 +998,7 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
@@ -1198,7 +1198,7 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -1218,7 +1218,7 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -1227,6 +1227,10 @@
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -1295,6 +1299,10 @@
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Unproved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -1312,9 +1320,9 @@
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Unproved">
+<Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -1396,6 +1404,18 @@
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
+<Simple_Goal status="Unproved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Unproved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+</Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
@@ -1406,7 +1426,11 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
@@ -1424,13 +1448,37 @@
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Unproved">
+<Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Unproved">
+<Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -2984,9 +3032,25 @@
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
@@ -3002,7 +3066,7 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
@@ -3186,7 +3250,7 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
@@ -3202,11 +3266,23 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -3570,7 +3646,7 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -3579,6 +3655,26 @@
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -3826,11 +3922,31 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -4191,6 +4307,26 @@
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -4222,11 +4358,11 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
@@ -4274,11 +4410,11 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -4318,7 +4454,7 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
@@ -4370,7 +4506,7 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -4390,7 +4526,7 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -4652,17 +4788,49 @@
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Unproved">
+<Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -4672,9 +4840,9 @@
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
-<Simple_Goal status="Proved">
+<Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -4704,17 +4872,21 @@
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Unproved">
+<Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Unproved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -4766,11 +4938,15 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
@@ -4784,17 +4960,17 @@
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Proved">
+<Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
-<Simple_Goal status="Unproved">
+<Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
@@ -5068,21 +5244,33 @@
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Proved">
+<Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
-<Simple_Goal status="Unproved">
+<Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -5166,11 +5354,11 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
@@ -5202,7 +5390,7 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -5214,7 +5402,7 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -5460,17 +5648,29 @@
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Unproved">
+<Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Unproved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
@@ -5570,7 +5770,11 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
@@ -5584,13 +5788,13 @@
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Proved">
+<Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
-<Simple_Goal status="Unproved">
+<Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
@@ -5876,17 +6080,25 @@
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Proved">
+<Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
-<Simple_Goal status="Unproved">
+<Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -5910,11 +6122,11 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
@@ -6058,11 +6270,15 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -6084,13 +6300,21 @@
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
@@ -6122,7 +6346,7 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -6142,11 +6366,15 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -6404,6 +6632,14 @@
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
@@ -6418,7 +6654,7 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -6427,6 +6663,26 @@
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -6674,11 +6930,31 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -7039,6 +7315,26 @@
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -7094,11 +7390,11 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
@@ -7142,11 +7438,11 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -7194,7 +7490,7 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
@@ -7218,7 +7514,7 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -7238,7 +7534,7 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -7712,17 +8008,49 @@
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Unproved">
+<Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -7732,9 +8060,9 @@
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
-<Simple_Goal status="Proved">
+<Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -7788,17 +8116,21 @@
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Unproved">
+<Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Unproved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -7826,11 +8158,15 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
@@ -7843,6 +8179,14 @@
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Unproved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+</Simple_Goal>
+<Simple_Goal status="Unproved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -7852,13 +8196,13 @@
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
-<Simple_Goal status="Unproved">
+<Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Unproved">
+<Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -8094,15 +8438,31 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -8202,11 +8562,11 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
@@ -8222,7 +8582,7 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -8234,7 +8594,27 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -8281,16 +8661,368 @@
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Unproved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Unproved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+</Simple_Goal>
+<Simple_Goal status="Unproved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Proved">
+<Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -8300,17 +9032,17 @@
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Proved">
+<Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Proved">
+<Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -8356,13 +9088,13 @@
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Proved">
+<Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
-<Simple_Goal status="Proved">
+<Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -8412,17 +9144,17 @@
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Proved">
+<Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
-<Simple_Goal status="Proved">
+<Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
-<Simple_Goal status="Proved">
+<Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -8546,7 +9278,7 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
@@ -8555,10 +9287,6 @@
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Unproved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -8604,17 +9332,17 @@
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Proved">
+<Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
-<Simple_Goal status="Proved">
+<Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
-<Simple_Goal status="Proved">
+<Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -8632,9 +9360,9 @@
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Proved">
+<Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -8652,14 +9380,6 @@
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Unproved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
-</Simple_Goal>
-<Simple_Goal status="Unproved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
-</Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
@@ -8674,7 +9394,7 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
@@ -8727,14 +9447,6 @@
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Unproved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
-</Simple_Goal>
-<Simple_Goal status="Unproved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -8771,18 +9483,10 @@
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Unproved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
-</Simple_Goal>
-<Simple_Goal status="Unproved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
-<Simple_Goal status="Unproved">
+<Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -8904,13 +9608,13 @@
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Unproved">
+<Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Unproved">
+<Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -8948,13 +9652,13 @@
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Unproved">
+<Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Unproved">
+<Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
@@ -8968,9 +9672,9 @@
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Proved">
+<Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -9008,14 +9712,6 @@
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Unproved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
-</Simple_Goal>
-<Simple_Goal status="Unproved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
-</Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
@@ -9255,14 +9951,6 @@
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Unproved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -9274,19 +9962,11 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -9535,14 +10215,6 @@
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Unproved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
-</Simple_Goal>
-<Simple_Goal status="Unproved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -9696,9 +10368,9 @@
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Proved">
+<Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -9732,21 +10404,21 @@
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Proved">
+<Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
-<Simple_Goal status="Proved">
+<Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Proved">
+<Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -9908,9 +10580,9 @@
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Proved">
+<Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -9927,14 +10599,10 @@
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Unproved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -10015,6 +10683,22 @@
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Unproved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Unproved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+</Simple_Goal>
+<Simple_Goal status="Unproved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -10106,7 +10790,7 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -10126,7 +10810,7 @@
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -10207,22 +10891,10 @@
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Unproved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
-</Simple_Goal>
-<Simple_Goal status="Unproved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Unproved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -10299,14 +10971,6 @@
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Unproved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
-</Simple_Goal>
-<Simple_Goal status="Unproved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -10319,14 +10983,6 @@
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Unproved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
-</Simple_Goal>
-<Simple_Goal status="Unproved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -11568,13 +12224,13 @@
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Proved">
+<Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
-<Simple_Goal status="Proved">
+<Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -11600,13 +12256,13 @@
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Proved">
+<Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
-<Simple_Goal status="Proved">
+<Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -11639,14 +12295,6 @@
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Unproved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
-</Simple_Goal>
-<Simple_Goal status="Unproved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -11655,14 +12303,6 @@
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Unproved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
-</Simple_Goal>
-<Simple_Goal status="Unproved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -11784,13 +12424,13 @@
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Proved">
+<Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
-<Simple_Goal status="Proved">
+<Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -11815,6 +12455,14 @@
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Unproved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+</Simple_Goal>
+<Simple_Goal status="Unproved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -11824,13 +12472,13 @@
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Unproved">
+<Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Unproved">
+<Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -11840,13 +12488,13 @@
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Unproved">
+<Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Unproved">
+<Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -12442,7 +13090,111 @@
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(1),(?; 0)" proofState="Proved(1)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -12982,6 +13734,54 @@
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(1),(?; 0)" proofState="Proved(1)"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
@@ -14370,118 +15170,6 @@
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(1),(?; 0)" proofState="Proved(1)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Refinement is correct</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
@@ -14547,6 +15235,246 @@
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(1),(?; 0)" proofState="Proved(1)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(1),(?; 0)" proofState="Proved(1)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
+</Simple_Goal>
+<Simple_Goal status="Proved">
+<Tag>Refinement is correct</Tag>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
@@ -14709,9 +15637,9 @@
 <Tag>Refinement is correct</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Unproved">
+<Simple_Goal status="Proved">
 <Tag>Refinement is correct</Tag>
-<Proof_State methodList="?" passList="Force(0),(?; 0; 1)" proofState="Unproved"/>
+<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
 <Simple_Goal status="Unproved">
 <Tag>Refinement is correct</Tag>
@@ -14992,765 +15920,9 @@
 <Tag>Operation is well defined</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
 </Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
 </Proof_Obligation>
 <Proof_Obligation>
 <Tag>WellDefinedness_release_button_at</Tag>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
-<Simple_Goal status="Proved">
-<Tag>Operation is well defined</Tag>
-<Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>
-</Simple_Goal>
 <Simple_Goal status="Proved">
 <Tag>Operation is well defined</Tag>
 <Proof_State methodList="pr" passList="Force(0),?" proofState="Proved(0)"/>

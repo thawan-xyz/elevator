@@ -1,0 +1,98 @@
+﻿IMPLEMENTATION
+  timer_i
+
+REFINES
+  timer
+
+IMPORTS
+  machine
+
+PROMOTES
+  board_passenger ,
+  disembark_passenger ,
+  insert_maintenance_key ,
+  remove_key ,
+  open_door
+
+CONCRETE_VARIABLES
+  global_time_value ,
+  door_open_duration ,
+  movement_duration
+
+INVARIANT
+  global_time_value : NAT &
+  global_time_value = global_time &
+
+  door_open_duration : 0 .. 119 &
+  movement_duration : 0 .. 4
+
+INITIALISATION
+  global_time_value := 0 ;
+  door_open_duration := 0 ;
+  movement_duration := 0
+
+LOCAL_OPERATIONS
+  update_counters =
+  BEGIN
+    door_open_duration , movement_duration : (
+      door_open_duration : 0 .. 119 &
+      movement_duration : 0 .. 4 &
+
+      ( elevator_state = OPEN & door_open_duration$0 < 119 =>
+         door_open_duration = door_open_duration$0 + 1 ) &
+      ( not ( elevator_state = OPEN & door_open_duration$0 < 119 ) =>
+         door_open_duration = 0 ) &
+
+      ( elevator_state = MOVING & movement_duration$0 < 4 =>
+         movement_duration = movement_duration$0 + 1 ) &
+      ( not ( elevator_state = MOVING & movement_duration$0 < 4 ) =>
+         movement_duration = 0 )
+    )
+  END
+
+OPERATIONS
+
+  tick =
+  VAR door_expired , movement_done IN
+    door_expired := bool ( door_open_duration >= 119 ) ;
+    movement_done := bool ( movement_duration >= 4 ) ;
+
+    global_time_value := global_time_value + 1 ;
+
+    update_counters ;
+
+    time_step ( door_expired , movement_done )
+  END ;
+
+  press_button ( button ) =
+  BEGIN
+    press_button_at ( button , global_time_value )
+  END ;
+
+  release_button ( button ) =
+  BEGIN
+    release_button_at ( button , global_time_value )
+  END ;
+
+  close_door =
+  BEGIN
+    shut_door ;
+    door_open_duration := 0
+  END ;
+
+  update_counters =
+  BEGIN
+    IF elevator_state = OPEN & door_open_duration < 119 THEN
+      door_open_duration := door_open_duration + 1
+    ELSIF elevator_state /= OPEN or door_open_duration >= 119 THEN
+      door_open_duration := 0
+    END ;
+
+    IF elevator_state = MOVING & movement_duration < 4 THEN
+      movement_duration := movement_duration + 1
+    ELSIF elevator_state /= MOVING or movement_duration >= 4 THEN
+      movement_duration := 0
+    END
+  END
+
+END

@@ -33,21 +33,22 @@ INITIALISATION
 
 LOCAL_OPERATIONS
   update_counters =
-  BEGIN
-    door_open_duration, movement_duration :(
-      door_open_duration : 0..119 &
-      movement_duration : 0..4 &
+  ANY new_door, new_movement WHERE
+    new_door : 0..119 &
+    new_movement : 0..4 &
 
-      (elevator_state = OPEN & door_open_duration$0 < 119 =>
-         door_open_duration = door_open_duration$0 + 1) &
-      (not(elevator_state = OPEN & door_open_duration$0 < 119) =>
-         door_open_duration = 0) &
+    (elevator_state = OPEN & door_open_duration < 119 =>
+       new_door = door_open_duration + 1) &
+    (not(elevator_state = OPEN & door_open_duration < 119) =>
+       new_door = 0) &
 
-      (elevator_state = MOVING & movement_duration$0 < 4 =>
-         movement_duration = movement_duration$0 + 1) &
-      (not(elevator_state = MOVING & movement_duration$0 < 4) =>
-         movement_duration = 0)
-    )
+    (elevator_state = MOVING & movement_duration < 4 =>
+       new_movement = movement_duration + 1) &
+    (not(elevator_state = MOVING & movement_duration < 4) =>
+       new_movement = 0)
+  THEN
+    door_open_duration := new_door ||
+    movement_duration := new_movement
   END
 
 OPERATIONS

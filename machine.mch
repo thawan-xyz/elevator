@@ -167,7 +167,6 @@ OPERATIONS
     passenger_weights := passenger_weights <- weight
   END;
 
-
   /*
   Registra a saída de um passageiro de determinado peso
   Remove uma ocorrência desse peso da sequência
@@ -218,7 +217,6 @@ OPERATIONS
     button_press_timestamps := {button} <<| button_press_timestamps
   END;
 
-
   /*
   Transiciona o elevador do estado BROKEN para MAINTENANCE pela chave física
   */
@@ -232,7 +230,6 @@ OPERATIONS
     pending_requests := {} ||
     button_press_timestamps := {}
   END;
-
 
   /*
   Retira o elevador do estado MAINTENANCE para OPEN (funcionando normalmente)

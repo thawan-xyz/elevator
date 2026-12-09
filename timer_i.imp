@@ -52,7 +52,6 @@ LOCAL_OPERATIONS
   END
 
 OPERATIONS
-
   tick =
   VAR door_expired, movement_done IN
     door_expired := bool(door_open_duration >= 119);
